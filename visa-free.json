@@ -1,0 +1,95 @@
+{
+  "name": "china-visa-free-countries",
+  "version": "2026.11.06",
+  "title": "China unilateral visa-free entry list",
+  "description": "Machine-readable mirror of China's unilateral visa-free entry policy for ordinary passport holders, as published by the National Immigration Administration.",
+  "source": {
+    "authority": "National Immigration Administration of the PRC",
+    "url": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html",
+    "list_published": "2026-02-17",
+    "retrieved": "2026-11-06"
+  },
+  "policy": {
+    "valid_until": "2026-12-31",
+    "stay_limit_days": 30,
+    "stay_counted_from": "00:00 on the day after entry",
+    "passport_type": "ordinary",
+    "permitted_purposes": [
+      "business",
+      "tourism",
+      "visiting relatives or friends",
+      "exchange visits",
+      "transit"
+    ],
+    "application_required": false,
+    "fee": false
+  },
+  "counts": {
+    "europe": 35,
+    "oceania": 2,
+    "asia": 7,
+    "americas": 6,
+    "total": 50
+  },
+  "countries": {
+    "europe": [
+      "Andorra",
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Iceland",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Liechtenstein",
+      "Luxembourg",
+      "Malta",
+      "Monaco",
+      "Montenegro",
+      "Netherlands",
+      "North Macedonia",
+      "Norway",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "United Kingdom"
+    ],
+    "oceania": [
+      "Australia",
+      "New Zealand"
+    ],
+    "asia": [
+      "Bahrain",
+      "Brunei",
+      "Japan",
+      "Kuwait",
+      "Oman",
+      "Saudi Arabia",
+      "South Korea"
+    ],
+    "americas": [
+      "Argentina",
+      "Brazil",
+      "Canada",
+      "Chile",
+      "Peru",
+      "Uruguay"
+    ]
+  },
+  "warning": "Time-limited policy. Verify against the source URL before relying on this. This dataset is a mirror, not the authority."
+}
