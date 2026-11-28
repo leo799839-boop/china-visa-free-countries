@@ -10,10 +10,23 @@ been extended several times.
 
 ```json
 {
-  "policy": { "valid_until": "2026-12-31", "stay_limit_days": 30 },
+  "policy": {
+    "valid_until": "2026-12-31",
+    "valid_until_applies_to": "48 of the 50 listed countries",
+    "validity_exceptions": [
+      { "country": "Brunei", "valid_until": null },
+      { "country": "Russia", "valid_until": "2027-12-31" }
+    ],
+    "stay_limit_days": 30
+  },
   "counts": { "total": 50 }
 }
 ```
+
+**Do not read `valid_until` as a blanket date.** It applies to 48 of the 50 countries.
+Brunei has no expiry date and Russia runs until 31 December 2027. Consumers should read
+`validity_exceptions` alongside `valid_until`. This distinction is easy to miss and several
+travel guides get it wrong.
 
 ## What the policy actually says
 
@@ -42,9 +55,11 @@ disagree, check the date on each page before trusting either.
 
 ## Update procedure
 
-1. Open the `source.url` in the dataset.
-2. If the list or the validity date changed, update `visa-free.json` and bump `version`.
-3. Add an entry to `CHANGELOG.md` with both the old and new validity date.
+1. Open the `source.url` in the dataset and `source.validity_faq.url` (the two can change
+   independently — the country list and the expiry dates have different update cycles).
+2. If the list, the validity dates, or the exceptions changed, update `visa-free.json` and
+   bump `version`.
+3. Add an entry to `CHANGELOG.md` with both the old and new validity dates.
 4. Do **not** edit the country names to match a shorter style; they must match the official
    naming so the data can be diffed against the source.
 
