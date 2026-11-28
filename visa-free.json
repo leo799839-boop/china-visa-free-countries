@@ -1,13 +1,18 @@
 {
   "name": "china-visa-free-countries",
-  "version": "2026.11.06",
+  "version": "2026.11.28",
   "title": "China unilateral visa-free entry list",
   "description": "Machine-readable mirror of China's unilateral visa-free entry policy for ordinary passport holders, as published by the National Immigration Administration.",
   "source": {
     "authority": "National Immigration Administration of the PRC",
     "url": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html",
     "list_published": "2026-02-17",
-    "retrieved": "2026-11-06"
+    "retrieved": "2026-11-28",
+    "validity_faq": {
+      "authority": "Embassy of the PRC in Switzerland, official visa-free FAQ",
+      "url": "https://ch.china-embassy.gov.cn/ger/ls_fw_s_1/sbqz/202608/t20260821_12008395.htm",
+      "published": "2026-08-21"
+    }
   },
   "policy": {
     "valid_until": "2026-12-31",
@@ -22,7 +27,20 @@
       "transit"
     ],
     "application_required": false,
-    "fee": false
+    "fee": false,
+    "valid_until_applies_to": "48 of the 50 listed countries",
+    "validity_exceptions": [
+      {
+        "country": "Brunei",
+        "valid_until": null,
+        "note": "No expiry date stated in the official FAQ."
+      },
+      {
+        "country": "Russia",
+        "valid_until": "2027-12-31",
+        "note": "Extended to 31 December 2027."
+      }
+    ]
   },
   "counts": {
     "europe": 35,
@@ -91,5 +109,5 @@
       "Uruguay"
     ]
   },
-  "warning": "Time-limited policy. Verify against the source URL before relying on this. This dataset is a mirror, not the authority."
+  "warning": "Time-limited policy with per-country exceptions. Use policy.valid_until together with policy.validity_exceptions, not as a blanket date. Verify against the source URL and the validity FAQ before relying on this. This dataset is a mirror, not the authority."
 }
